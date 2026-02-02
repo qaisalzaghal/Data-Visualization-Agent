@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-openai
+langchain-experimental
+pandas
+matplotlib
+tabulate
+python-dotenv
+streamlit
